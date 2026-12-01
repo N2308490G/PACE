@@ -45,3 +45,11 @@ python -m unittest certificates.test_grid_bounds
 ```
 
 The implementation lives in `src/`, with the C window search in `tools/ewr.c` and the bound calculations in `certificates/grid_bounds.py`. The full search profile reads `frozen/C3E_params.json`; C3E is the archival name of PACE. These entry points plan and verify new patrols. The paper's reported comparisons use the archived evaluation splits.
+
+## Recalculate the holdout results
+
+```sh
+python logs/verify_holdout.py
+```
+
+The command uses the Python standard library and reads the archived observations directly. It reports each of the 37 primary comparisons and the same-graph comparison with the analytical HPA-S cost. See the [holdout data and run logs](logs/) for the sample definition, denominators, and source of the benchmark values.
