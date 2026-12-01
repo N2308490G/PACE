@@ -1,0 +1,31 @@
+{
+ "W_list": [
+  6,
+  8,
+  10
+ ],
+ "c1_params": {
+  "bts_frac": 0.35,
+  "init_mode": "all",
+  "n_bts": 25000,
+  "n_ex": 2000,
+  "n_sa": 1500,
+  "n_starts": 4,
+  "n_tours": 3,
+  "n_walk": 100000,
+  "seed": 0,
+  "time_cap": 400,
+  "wt0": 0.002,
+  "wt1": 1e-05
+ },
+ "c2_cap": 450,
+ "c2_evals": 400000,
+ "c2_starts": 3,
+ "ewr_cap": 60,
+ "n_walk": 60000,
+ "seed": 0,
+ "stall": 4000,
+ "surg_cap": 120,
+ "wt0": 0.002,
+ "wt1": 1e-05
+}
